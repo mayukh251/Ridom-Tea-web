@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sequence: #0a0c0d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #0a0c0d;
+  color-scheme: dark;
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #0a0c0d;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+canvas {
+  display: block;
+}
+
+.reveal-card {
+  opacity: 0;
+  transform: translate3d(0, 32px, 0);
+  transition:
+    opacity 650ms ease,
+    transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-grid.is-visible .reveal-card {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.stagger-item {
+  opacity: 0;
+  transform: translate3d(0, 50px, 0) scale(0.98);
+  transition:
+    opacity 850ms ease,
+    transform 850ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.stagger-scope.is-visible .stagger-item {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 1ms !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
