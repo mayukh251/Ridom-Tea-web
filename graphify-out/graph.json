@@ -1,0 +1,568 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "vite.config.ts",
+      "file_type": "code",
+      "source_file": "vite.config.ts",
+      "source_location": "L1",
+      "id": "vite_config_ts",
+      "community": 12,
+      "norm_label": "vite.config.ts"
+    },
+    {
+      "label": "App.tsx",
+      "file_type": "code",
+      "source_file": "src\\App.tsx",
+      "source_location": "L1",
+      "id": "src_app_tsx",
+      "community": 3,
+      "norm_label": "app.tsx"
+    },
+    {
+      "label": "App()",
+      "file_type": "code",
+      "source_file": "src\\App.tsx",
+      "source_location": "L9",
+      "id": "src_app_app",
+      "community": 3,
+      "norm_label": "app()"
+    },
+    {
+      "label": "main.tsx",
+      "file_type": "code",
+      "source_file": "src\\main.tsx",
+      "source_location": "L1",
+      "id": "src_main_tsx",
+      "community": 13,
+      "norm_label": "main.tsx"
+    },
+    {
+      "label": "vite-env.d.ts",
+      "file_type": "code",
+      "source_file": "src\\vite-env.d.ts",
+      "source_location": "L1",
+      "id": "src_vite_env_d_ts",
+      "community": 14,
+      "norm_label": "vite-env.d.ts"
+    },
+    {
+      "label": "HeroSequence.tsx",
+      "file_type": "code",
+      "source_file": "src\\components\\HeroSequence.tsx",
+      "source_location": "L1",
+      "id": "src_components_herosequence_tsx",
+      "community": 0,
+      "norm_label": "herosequence.tsx"
+    },
+    {
+      "label": "getFramePath()",
+      "file_type": "code",
+      "source_file": "src\\components\\HeroSequence.tsx",
+      "source_location": "L7",
+      "id": "components_herosequence_getframepath",
+      "community": 0,
+      "norm_label": "getframepath()"
+    },
+    {
+      "label": "clamp()",
+      "file_type": "code",
+      "source_file": "src\\components\\HeroSequence.tsx",
+      "source_location": "L11",
+      "id": "components_herosequence_clamp",
+      "community": 0,
+      "norm_label": "clamp()"
+    },
+    {
+      "label": "drawImageCover()",
+      "file_type": "code",
+      "source_file": "src\\components\\HeroSequence.tsx",
+      "source_location": "L19",
+      "id": "components_herosequence_drawimagecover",
+      "community": 0,
+      "norm_label": "drawimagecover()"
+    },
+    {
+      "label": "CartButton.tsx",
+      "file_type": "code",
+      "source_file": "src\\components\\cart\\CartButton.tsx",
+      "source_location": "L1",
+      "id": "src_components_cart_cartbutton_tsx",
+      "community": 4,
+      "norm_label": "cartbutton.tsx"
+    },
+    {
+      "label": "CartButton()",
+      "file_type": "code",
+      "source_file": "src\\components\\cart\\CartButton.tsx",
+      "source_location": "L3",
+      "id": "cart_cartbutton_cartbutton",
+      "community": 4,
+      "norm_label": "cartbutton()"
+    },
+    {
+      "label": "CartDrawer.tsx",
+      "file_type": "code",
+      "source_file": "src\\components\\cart\\CartDrawer.tsx",
+      "source_location": "L1",
+      "id": "src_components_cart_cartdrawer_tsx",
+      "community": 15,
+      "norm_label": "cartdrawer.tsx"
+    },
+    {
+      "label": "FeaturedProductCard.tsx",
+      "file_type": "code",
+      "source_file": "src\\components\\product\\FeaturedProductCard.tsx",
+      "source_location": "L1",
+      "id": "src_components_product_featuredproductcard_tsx",
+      "community": 1,
+      "norm_label": "featuredproductcard.tsx"
+    },
+    {
+      "label": "FeaturedProductCard()",
+      "file_type": "code",
+      "source_file": "src\\components\\product\\FeaturedProductCard.tsx",
+      "source_location": "L10",
+      "id": "product_featuredproductcard_featuredproductcard",
+      "community": 1,
+      "norm_label": "featuredproductcard()"
+    },
+    {
+      "label": "ProductCard.tsx",
+      "file_type": "code",
+      "source_file": "src\\components\\product\\ProductCard.tsx",
+      "source_location": "L1",
+      "id": "src_components_product_productcard_tsx",
+      "community": 5,
+      "norm_label": "productcard.tsx"
+    },
+    {
+      "label": "ProductCard()",
+      "file_type": "code",
+      "source_file": "src\\components\\product\\ProductCard.tsx",
+      "source_location": "L11",
+      "id": "product_productcard_productcard",
+      "community": 5,
+      "norm_label": "productcard()"
+    },
+    {
+      "label": "RatingStars.tsx",
+      "file_type": "code",
+      "source_file": "src\\components\\product\\RatingStars.tsx",
+      "source_location": "L1",
+      "id": "src_components_product_ratingstars_tsx",
+      "community": 6,
+      "norm_label": "ratingstars.tsx"
+    },
+    {
+      "label": "RatingStars()",
+      "file_type": "code",
+      "source_file": "src\\components\\product\\RatingStars.tsx",
+      "source_location": "L6",
+      "id": "product_ratingstars_ratingstars",
+      "community": 6,
+      "norm_label": "ratingstars()"
+    },
+    {
+      "label": "MagneticButton.tsx",
+      "file_type": "code",
+      "source_file": "src\\components\\ui\\MagneticButton.tsx",
+      "source_location": "L1",
+      "id": "src_components_ui_magneticbutton_tsx",
+      "community": 7,
+      "norm_label": "magneticbutton.tsx"
+    },
+    {
+      "label": "MagneticButton()",
+      "file_type": "code",
+      "source_file": "src\\components\\ui\\MagneticButton.tsx",
+      "source_location": "L8",
+      "id": "ui_magneticbutton_magneticbutton",
+      "community": 7,
+      "norm_label": "magneticbutton()"
+    },
+    {
+      "label": "CartContext.tsx",
+      "file_type": "code",
+      "source_file": "src\\context\\CartContext.tsx",
+      "source_location": "L1",
+      "id": "src_context_cartcontext_tsx",
+      "community": 8,
+      "norm_label": "cartcontext.tsx"
+    },
+    {
+      "label": "CartProvider()",
+      "file_type": "code",
+      "source_file": "src\\context\\CartContext.tsx",
+      "source_location": "L29",
+      "id": "context_cartcontext_cartprovider",
+      "community": 8,
+      "norm_label": "cartprovider()"
+    },
+    {
+      "label": "products.ts",
+      "file_type": "code",
+      "source_file": "src\\data\\products.ts",
+      "source_location": "L1",
+      "id": "src_data_products_ts",
+      "community": 16,
+      "norm_label": "products.ts"
+    },
+    {
+      "label": "testimonials.ts",
+      "file_type": "code",
+      "source_file": "src\\data\\testimonials.ts",
+      "source_location": "L1",
+      "id": "src_data_testimonials_ts",
+      "community": 17,
+      "norm_label": "testimonials.ts"
+    },
+    {
+      "label": "useImagePreloader.ts",
+      "file_type": "code",
+      "source_file": "src\\hooks\\useImagePreloader.ts",
+      "source_location": "L1",
+      "id": "src_hooks_useimagepreloader_ts",
+      "community": 9,
+      "norm_label": "useimagepreloader.ts"
+    },
+    {
+      "label": "useImagePreloader()",
+      "file_type": "code",
+      "source_file": "src\\hooks\\useImagePreloader.ts",
+      "source_location": "L23",
+      "id": "hooks_useimagepreloader_useimagepreloader",
+      "community": 9,
+      "norm_label": "useimagepreloader()"
+    },
+    {
+      "label": "useMouseParallax.ts",
+      "file_type": "code",
+      "source_file": "src\\hooks\\useMouseParallax.ts",
+      "source_location": "L1",
+      "id": "src_hooks_usemouseparallax_ts",
+      "community": 1,
+      "norm_label": "usemouseparallax.ts"
+    },
+    {
+      "label": "useMouseParallax()",
+      "file_type": "code",
+      "source_file": "src\\hooks\\useMouseParallax.ts",
+      "source_location": "L8",
+      "id": "hooks_usemouseparallax_usemouseparallax",
+      "community": 1,
+      "norm_label": "usemouseparallax()"
+    },
+    {
+      "label": "useScrollReveal.ts",
+      "file_type": "code",
+      "source_file": "src\\hooks\\useScrollReveal.ts",
+      "source_location": "L1",
+      "id": "src_hooks_usescrollreveal_ts",
+      "community": 2,
+      "norm_label": "usescrollreveal.ts"
+    },
+    {
+      "label": "useScrollReveal()",
+      "file_type": "code",
+      "source_file": "src\\hooks\\useScrollReveal.ts",
+      "source_location": "L8",
+      "id": "hooks_usescrollreveal_usescrollreveal",
+      "community": 2,
+      "norm_label": "usescrollreveal()"
+    },
+    {
+      "label": "useStaggerReveal.ts",
+      "file_type": "code",
+      "source_file": "src\\hooks\\useStaggerReveal.ts",
+      "source_location": "L1",
+      "id": "src_hooks_usestaggerreveal_ts",
+      "community": 10,
+      "norm_label": "usestaggerreveal.ts"
+    },
+    {
+      "label": "useStaggerReveal()",
+      "file_type": "code",
+      "source_file": "src\\hooks\\useStaggerReveal.ts",
+      "source_location": "L8",
+      "id": "hooks_usestaggerreveal_usestaggerreveal",
+      "community": 10,
+      "norm_label": "usestaggerreveal()"
+    },
+    {
+      "label": "CatalogGrid.tsx",
+      "file_type": "code",
+      "source_file": "src\\sections\\CatalogGrid.tsx",
+      "source_location": "L1",
+      "id": "src_sections_cataloggrid_tsx",
+      "community": 18,
+      "norm_label": "cataloggrid.tsx"
+    },
+    {
+      "label": "Footer.tsx",
+      "file_type": "code",
+      "source_file": "src\\sections\\Footer.tsx",
+      "source_location": "L1",
+      "id": "src_sections_footer_tsx",
+      "community": 11,
+      "norm_label": "footer.tsx"
+    },
+    {
+      "label": "Footer()",
+      "file_type": "code",
+      "source_file": "src\\sections\\Footer.tsx",
+      "source_location": "L1",
+      "id": "sections_footer_footer",
+      "community": 11,
+      "norm_label": "footer()"
+    },
+    {
+      "label": "ProductShowcase.tsx",
+      "file_type": "code",
+      "source_file": "src\\sections\\ProductShowcase.tsx",
+      "source_location": "L1",
+      "id": "src_sections_productshowcase_tsx",
+      "community": 19,
+      "norm_label": "productshowcase.tsx"
+    },
+    {
+      "label": "Testimonials.tsx",
+      "file_type": "code",
+      "source_file": "src\\sections\\Testimonials.tsx",
+      "source_location": "L1",
+      "id": "src_sections_testimonials_tsx",
+      "community": 2,
+      "norm_label": "testimonials.tsx"
+    },
+    {
+      "label": "Testimonials()",
+      "file_type": "code",
+      "source_file": "src\\sections\\Testimonials.tsx",
+      "source_location": "L4",
+      "id": "sections_testimonials_testimonials",
+      "community": 2,
+      "norm_label": "testimonials()"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\App.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "src_app_tsx",
+      "_tgt": "src_app_app",
+      "source": "src_app_tsx",
+      "target": "src_app_app",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\components\\HeroSequence.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_src": "src_components_herosequence_tsx",
+      "_tgt": "components_herosequence_getframepath",
+      "source": "src_components_herosequence_tsx",
+      "target": "components_herosequence_getframepath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\components\\HeroSequence.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "src_components_herosequence_tsx",
+      "_tgt": "components_herosequence_clamp",
+      "source": "src_components_herosequence_tsx",
+      "target": "components_herosequence_clamp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\components\\HeroSequence.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_src": "src_components_herosequence_tsx",
+      "_tgt": "components_herosequence_drawimagecover",
+      "source": "src_components_herosequence_tsx",
+      "target": "components_herosequence_drawimagecover",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\components\\cart\\CartButton.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_src": "src_components_cart_cartbutton_tsx",
+      "_tgt": "cart_cartbutton_cartbutton",
+      "source": "src_components_cart_cartbutton_tsx",
+      "target": "cart_cartbutton_cartbutton",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\components\\product\\FeaturedProductCard.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "src_components_product_featuredproductcard_tsx",
+      "_tgt": "product_featuredproductcard_featuredproductcard",
+      "source": "src_components_product_featuredproductcard_tsx",
+      "target": "product_featuredproductcard_featuredproductcard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src\\components\\product\\FeaturedProductCard.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_src": "product_featuredproductcard_featuredproductcard",
+      "_tgt": "hooks_usemouseparallax_usemouseparallax",
+      "source": "product_featuredproductcard_featuredproductcard",
+      "target": "hooks_usemouseparallax_usemouseparallax"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\components\\product\\ProductCard.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "src_components_product_productcard_tsx",
+      "_tgt": "product_productcard_productcard",
+      "source": "src_components_product_productcard_tsx",
+      "target": "product_productcard_productcard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\components\\product\\RatingStars.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_src": "src_components_product_ratingstars_tsx",
+      "_tgt": "product_ratingstars_ratingstars",
+      "source": "src_components_product_ratingstars_tsx",
+      "target": "product_ratingstars_ratingstars",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\components\\ui\\MagneticButton.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_src": "src_components_ui_magneticbutton_tsx",
+      "_tgt": "ui_magneticbutton_magneticbutton",
+      "source": "src_components_ui_magneticbutton_tsx",
+      "target": "ui_magneticbutton_magneticbutton",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\context\\CartContext.tsx",
+      "source_location": "L29",
+      "weight": 1.0,
+      "_src": "src_context_cartcontext_tsx",
+      "_tgt": "context_cartcontext_cartprovider",
+      "source": "src_context_cartcontext_tsx",
+      "target": "context_cartcontext_cartprovider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\hooks\\useImagePreloader.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_src": "src_hooks_useimagepreloader_ts",
+      "_tgt": "hooks_useimagepreloader_useimagepreloader",
+      "source": "src_hooks_useimagepreloader_ts",
+      "target": "hooks_useimagepreloader_useimagepreloader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\hooks\\useMouseParallax.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_src": "src_hooks_usemouseparallax_ts",
+      "_tgt": "hooks_usemouseparallax_usemouseparallax",
+      "source": "src_hooks_usemouseparallax_ts",
+      "target": "hooks_usemouseparallax_usemouseparallax",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\hooks\\useScrollReveal.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_src": "src_hooks_usescrollreveal_ts",
+      "_tgt": "hooks_usescrollreveal_usescrollreveal",
+      "source": "src_hooks_usescrollreveal_ts",
+      "target": "hooks_usescrollreveal_usescrollreveal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src\\sections\\Testimonials.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "sections_testimonials_testimonials",
+      "_tgt": "hooks_usescrollreveal_usescrollreveal",
+      "source": "hooks_usescrollreveal_usescrollreveal",
+      "target": "sections_testimonials_testimonials"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\hooks\\useStaggerReveal.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_src": "src_hooks_usestaggerreveal_ts",
+      "_tgt": "hooks_usestaggerreveal_usestaggerreveal",
+      "source": "src_hooks_usestaggerreveal_ts",
+      "target": "hooks_usestaggerreveal_usestaggerreveal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\sections\\Footer.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "src_sections_footer_tsx",
+      "_tgt": "sections_footer_footer",
+      "source": "src_sections_footer_tsx",
+      "target": "sections_footer_footer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\sections\\Testimonials.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "src_sections_testimonials_tsx",
+      "_tgt": "sections_testimonials_testimonials",
+      "source": "src_sections_testimonials_tsx",
+      "target": "sections_testimonials_testimonials",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}

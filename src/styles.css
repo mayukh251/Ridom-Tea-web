@@ -2,6 +2,8 @@
 
 @theme {
   --color-sequence: #0a0c0d;
+  --color-hero-glass: #2b3234;
+  --color-hero-ink: #f3eee4;
 }
 
 * {
@@ -26,6 +28,54 @@ body {
 
 canvas {
   display: block;
+}
+
+.hero-sequence-canvas {
+  /* Keep the animated frame visible; only the far edges dissolve softly. */
+  -webkit-mask-image: radial-gradient(
+    ellipse 72% 88% at center,
+    #000 0%,
+    #000 68%,
+    rgba(0, 0, 0, 0.82) 78%,
+    rgba(0, 0, 0, 0.28) 90%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(
+    ellipse 72% 88% at center,
+    #000 0%,
+    #000 68%,
+    rgba(0, 0, 0, 0.82) 78%,
+    rgba(0, 0, 0, 0.28) 90%,
+    transparent 100%
+  );
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  contain: paint;
+}
+
+.hero-glass-surface {
+  background: #2b3234;
+}
+
+.hero-title-glass {
+  background: rgba(43, 50, 52, 0.58);
+  border: 1px solid rgba(243, 238, 228, 0.16);
+  backdrop-filter: blur(18px) saturate(1.08);
+}
+
+.hero-copy-panel {
+  background: linear-gradient(
+    90deg,
+    rgba(12, 15, 13, 0.58),
+    rgba(12, 15, 13, 0.34) 62%,
+    rgba(12, 15, 13, 0)
+  );
+  backdrop-filter: blur(8px) saturate(1.05);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
 }
 
 .reveal-card {
