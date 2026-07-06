@@ -101,7 +101,7 @@ export function HeroSequence() {
 
     const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
     const width = window.innerWidth;
-    const height = window.innerHeight;
+    const height = window.visualViewport?.height ?? window.innerHeight;
 
     canvas.style.width = `${width}px`;
     canvas.style.height = `${height}px`;
@@ -166,19 +166,19 @@ export function HeroSequence() {
   return (
     <section
       ref={sectionRef}
-      className="hero-glass-surface relative h-[300vh] overflow-clip"
+      className="hero-glass-surface relative h-[260svh] overflow-clip md:h-[300vh]"
       aria-label="Ridom premium tea hero sequence"
     >
-      <div className="hero-glass-surface sticky top-0 h-screen overflow-hidden">
+      <div className="hero-glass-surface sticky top-0 h-[100svh] overflow-hidden md:h-screen">
         <canvas
           ref={canvasRef}
-          className="h-screen w-screen bg-hero-glass"
+          className="h-[100svh] w-screen bg-hero-glass md:h-screen"
           aria-hidden="true"
         />
 
-        <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex items-center justify-between px-6 py-5 text-xs uppercase tracking-[0.24em] text-hero-ink/65 md:px-10">
+        <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex items-center justify-between gap-4 px-4 py-4 text-[0.62rem] uppercase tracking-[0.2em] text-hero-ink/75 md:px-10 md:py-5 md:text-xs md:tracking-[0.24em]">
           <span>Ridom</span>
-          <span>Premium Darjeeling Tea</span>
+          <span className="hidden sm:inline">Premium Darjeeling Tea</span>
         </div>
 
         <div className="hero-title-glass pointer-events-none absolute left-1/2 top-6 z-10 hidden -translate-x-1/2 rounded-full px-6 py-3 text-center text-hero-ink md:block">
@@ -190,15 +190,15 @@ export function HeroSequence() {
           </h2>
         </div>
 
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10 px-6 pb-10 md:px-10 md:pb-14">
-          <div className="hero-copy-panel max-w-xl rounded-[2rem] px-5 py-5 md:px-7 md:py-6">
-            <p className="mb-3 text-xs uppercase tracking-[0.3em] text-white/80">
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10 px-4 pb-6 md:px-10 md:pb-14">
+          <div className="hero-copy-panel max-w-[22rem] rounded-[1.5rem] px-4 py-4 md:max-w-xl md:rounded-[2rem] md:px-7 md:py-6">
+            <p className="mb-2 text-[0.62rem] uppercase tracking-[0.24em] text-white/80 md:mb-3 md:text-xs md:tracking-[0.3em]">
               Glass-lit single estate
             </p>
-            <h1 className="text-balance text-5xl font-semibold leading-[0.95] text-white md:text-7xl">
+            <h1 className="text-balance text-[2.55rem] font-semibold leading-[0.95] text-white sm:text-5xl md:text-7xl">
               Darjeeling, poured into focus.
             </h1>
-            <p className="mt-5 max-w-md text-sm leading-6 text-white/82 md:text-base">
+            <p className="mt-4 max-w-[18rem] text-xs leading-5 text-white/82 sm:max-w-md md:mt-5 md:text-base md:leading-6">
               A premium loose-leaf ritual with a soft gallery glow, built to
               move with every scroll.
             </p>

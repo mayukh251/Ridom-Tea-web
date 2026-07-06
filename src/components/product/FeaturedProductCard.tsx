@@ -17,7 +17,7 @@ export function FeaturedProductCard({ product }: FeaturedProductCardProps) {
       ref={elementRef}
       onPointerMove={onPointerMove}
       onPointerLeave={onPointerLeave}
-      className="group relative min-h-[32rem] overflow-hidden rounded-[1.75rem] border border-white/10 bg-stone-950/70 shadow-2xl shadow-black/30 transition-transform duration-300 ease-out [transform:translate3d(var(--parallax-x,0),var(--parallax-y,0),0)] hover:border-[var(--product-accent)] hover:shadow-[0_30px_110px_color-mix(in_srgb,var(--product-accent)_28%,transparent)]"
+      className="group relative min-h-[28rem] overflow-hidden rounded-[1.5rem] border border-white/10 bg-stone-950/70 shadow-2xl shadow-black/30 transition-transform duration-300 ease-out [transform:translate3d(var(--parallax-x,0),var(--parallax-y,0),0)] hover:border-[var(--product-accent)] hover:shadow-[0_30px_110px_color-mix(in_srgb,var(--product-accent)_28%,transparent)] md:min-h-[32rem] md:rounded-[1.75rem]"
       style={{ "--product-accent": product.themeColor } as CSSProperties}
     >
       <img
@@ -28,7 +28,7 @@ export function FeaturedProductCard({ product }: FeaturedProductCardProps) {
       />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,var(--product-accent),transparent_34%),linear-gradient(180deg,rgba(10,12,13,0.12),rgba(10,12,13,0.92))] opacity-80" />
 
-      <div className="relative flex h-full min-h-[32rem] flex-col justify-end p-6 md:p-8">
+      <div className="relative flex h-full min-h-[28rem] flex-col justify-end p-5 md:min-h-[32rem] md:p-8">
         <p className="mb-3 text-xs uppercase tracking-[0.28em] text-stone-200/75">
           {product.category}
         </p>
@@ -52,7 +52,7 @@ export function FeaturedProductCard({ product }: FeaturedProductCardProps) {
           ))}
         </div>
 
-        <div className="mt-6 flex translate-y-4 items-center justify-between opacity-0 transition duration-300 ease-out group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:translate-y-0 group-focus-within:opacity-100">
+        <div className="mt-6 flex items-center justify-between gap-4 transition duration-300 ease-out md:translate-y-4 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 md:group-focus-within:translate-y-0 md:group-focus-within:opacity-100">
           <span className="text-lg font-semibold">${product.price}</span>
           <button
             type="button"

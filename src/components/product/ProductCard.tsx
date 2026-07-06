@@ -46,13 +46,13 @@ export function ProductCard({ product }: ProductCardProps) {
           <p className="text-lg font-semibold">${product.price}</p>
         </div>
 
-        <div className="mt-5 flex items-center justify-between gap-4">
+        <div className="mt-5 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <RatingStars rating={product.rating} reviewCount={product.reviewCount} />
           <MagneticButton
             type="button"
             onClick={() => addItem(product)}
             aria-label={`Add ${product.name} to cart`}
-            className="shadow-lg shadow-stone-950/10"
+            className="w-full justify-center shadow-lg shadow-stone-950/10 sm:w-auto"
           >
             Add to Cart
           </MagneticButton>

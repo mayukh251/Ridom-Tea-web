@@ -14,13 +14,13 @@ export function CartDrawer() {
       />
 
       <aside
-        className={`fixed right-0 top-0 z-50 flex h-dvh w-full max-w-md flex-col border-l border-white/10 bg-[#0a0c0d] text-stone-50 shadow-2xl shadow-black/40 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+        className={`fixed right-0 top-0 z-50 flex h-dvh w-full max-w-md flex-col border-l border-white/10 bg-[#0a0c0d] text-stone-50 shadow-2xl shadow-black/40 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] sm:w-[min(28rem,100vw)] ${
           isOpen ? "translate-x-0" : "translate-x-full"
         }`}
         aria-label="Shopping cart"
         aria-hidden={!isOpen}
       >
-        <header className="flex items-center justify-between border-b border-white/10 p-6">
+        <header className="flex items-center justify-between border-b border-white/10 p-5 md:p-6">
           <div>
             <p className="text-xs uppercase tracking-[0.28em] text-stone-500">
               Ridom
@@ -37,7 +37,7 @@ export function CartDrawer() {
           </button>
         </header>
 
-        <div className="flex-1 overflow-y-auto p-6">
+        <div className="flex-1 overflow-y-auto p-5 md:p-6">
           {items.length === 0 ? (
             <div className="grid h-full place-items-center text-center">
               <div>
@@ -84,7 +84,7 @@ export function CartDrawer() {
           )}
         </div>
 
-        <footer className="border-t border-white/10 p-6">
+        <footer className="border-t border-white/10 p-5 md:p-6">
           <div className="mb-5 flex items-center justify-between text-lg">
             <span className="text-stone-400">Subtotal</span>
             <span className="font-semibold">${subtotal}</span>

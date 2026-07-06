@@ -72,7 +72,7 @@ export function MagneticButton({
   return (
     <button
       ref={buttonRef}
-      className={`rounded-full px-5 py-3 text-sm font-semibold transition-[background-color,box-shadow,transform] duration-300 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#b7c99b] ${variantClasses} ${className}`}
+      className={`inline-flex items-center rounded-full px-5 py-3 text-sm font-semibold transition-[background-color,box-shadow,transform] duration-300 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#b7c99b] ${variantClasses} ${className}`}
       onPointerMove={handlePointerMove}
       onPointerLeave={handlePointerLeave}
       {...props}
